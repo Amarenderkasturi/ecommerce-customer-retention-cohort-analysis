@@ -1,0 +1,19 @@
+KPI,Value
+Raw Transaction Rows,541909.0
+Missing CustomerID Rows Removed,135080.0
+Cancelled Invoices Removed,9288.0
+Exact Duplicate Line Items Removed,5192.0
+Clean Paid Line Items,392692.0
+Unique Paid Orders,18532.0
+Unique Paying Customers,4338.0
+Total Paid Revenue (GBP),8887208.89
+Average Order Value (GBP),479.56
+Median Order Value (GBP),302.57
+Repeat Buyers Count,2845.0
+Repeat Buyer Rate (%),65.58
+Repeat Buyer Revenue Share (%),93.09
+Avg Month-1 Retention (%),20.62
+Avg Month-3 Retention (%),23.24
+Avg Month-6 Retention (%),24.37
+Dec-2010 Cohort Month-11 Retention (%),50.28
+SQL vs Pandas Max Matrix Diff,0.0
